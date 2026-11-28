@@ -1,0 +1,4 @@
+setuptools
+wheel
+build
+pyspark>=3.5,<4.0
